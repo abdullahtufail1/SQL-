@@ -1,0 +1,18 @@
+# - Limiting & Aliasing 
+
+Select *
+from Employee_demographics
+order by age Desc
+limit 2, 1
+;
+
+
+
+select gender, avg(age) as avg_age
+from employee_demographics
+group by gender
+having avg_age > 40 
+;
+
+
+
